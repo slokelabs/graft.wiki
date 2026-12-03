@@ -101,6 +101,10 @@ Need custom paths, group permissions, or `nginx -s reload`? Configure them local
 - [Host Agent & Delivery](Host-Agent) — `enroll`, `pull`, `daemon`, `acme.sh`-style flags, scheduling, and Nginx/Caddy snippets
 - [Configuration Reference](Configuration) — Environment variables, `graft.toml` options, and workspace layout
 
+## License
+
+Licensed under the [Apache License 2.0](https://github.com/slokelabs/graft/blob/main/LICENSE).
+
 ---
 
 > _This wiki is automatically synced from [`README.md`](https://github.com/slokelabs/graft/blob/main/README.md) and [`docs/`](https://github.com/slokelabs/graft/tree/main/docs) in the main repository. Please submit edits via pull request rather than editing wiki pages directly._
